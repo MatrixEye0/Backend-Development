@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package todoPackage;
+
+//  Mere Todo server ke paas ye do functions available hain."
+service Todo{ 
+    rpc createTodo(TodoItem) returns (TodoItem);
+    rpc readTodos(void) returns (TodoItems);
+}
+message void {
+
+}
+// 1 , 2 is serial number and int32 and string define how todo look
+message TodoItem{
+    int32 id = 1;
+    string text = 2;
+}
+
+// repeated mean Multiple TodoItem objects allowed hain.
+message TodoItems{
+    repeated TodoItem items = 1;
+}

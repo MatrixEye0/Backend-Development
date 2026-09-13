@@ -1,0 +1,28 @@
+gRPC (Google Remote Procedure Call) ek modern RPC framework hai jiska use 
+ek application/service ko doosri application/service ke functions ko network ke through call karne ke liye kiya jata hai.
+andar ki service me communication karna
+
+Normally getUser() tumhare same application ka function ho sakta hai.
+gRPC mein getUser(101) actually network ke through kisi doosre service/server par execute ho sakta hai.
+gRPC ek framework hai jo RPC ko implement karne ka standardized way provide karta hai.
+
+Contract-first development
+Client aur server pehle agree karte hain ki API ka structure kya hoga.
+Ye contract generally ek: .proto file mein define hota hai.
+
+.proto => Protocol Buffers definition file Ye gRPC application ka contract/blueprint hota hai.
+gRPC normally JSON ki jagah binary Protocol Buffers use karta hai.
+
+Traditional REST: HTTP/1.1 commonly + JSON
+
+gRPC: HTTP/2 + Protocol Buffers => why http/2 =>  Multiplexing Ek single TCP connection par multiple requests simultaneously ja sakti hain.
+
+4 types of communication in gRPC:
+1. Unary RPC
+2. Server Streaming (client one request server multiple request send kar sakte hai )
+3. Client Streaming (client multiple)
+4. Bidirectional Streaming (dono side se simultaneously strem kar sakte ho)
+
+step to use:
+1. npm install @grpc/grpc-js
+2. and so on
