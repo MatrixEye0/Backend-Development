@@ -1,0 +1,9 @@
+frontend exactly wahi data request karta hai jo usse chahiye.   
+GraphQL REST ka replacement har project mein nahi hai. Most normal MERN projects ke liye REST enough hai; 
+GraphQL especially useful hota hai jab frontend ko complex/variable data fetching chahiye, 
+multiple clients hain, ya large data graph manage karna hai.  
+
+Usually single /graphql endpoint & restapi have multiple endpoint
+
+1. npm install express graphql @apollo/server
+
