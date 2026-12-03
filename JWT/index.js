@@ -71,7 +71,7 @@ app.post("/login", auth,async(req, res) => {
     }
 });
 
-// error page middleware
+// error page middleware code
 app.use((req, res) => {
     res.status(404).send("<h1>404 - Page Not Found</h1>");
 });
